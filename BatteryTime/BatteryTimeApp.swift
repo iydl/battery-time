@@ -118,7 +118,7 @@ private func openSettings() {
 
 // Point this at your release manifest. GitHub example:
 // "https://api.github.com/repos/YOUR_USERNAME/battery-time/releases/latest"
-private let kUpdateCheckURL = ""
+private let kUpdateCheckURL = "https://api.github.com/repos/iydl/battery-time/releases/latest"
 
 class UpdateChecker: ObservableObject {
     @Published var isChecking = false
